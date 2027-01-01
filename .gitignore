@@ -1,4 +1,6 @@
 *.pyc
+__pycache__/
+.venv/
 notebooks/MNIST_data/
 notebooks/.ipynb_checkpoints/
 data/
