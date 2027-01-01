@@ -1,0 +1,3 @@
+-r requirements.txt
+holoviews>=1.18
+jupyter

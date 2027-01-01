@@ -1,0 +1,5 @@
+tensorflow>=2.16
+# TensorFlow 2.22.1 fails to import with NumPy 2.6.
+numpy>=1.26,<2.6
+matplotlib>=3.8
+tqdm>=4.66
